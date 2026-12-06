@@ -8,8 +8,8 @@
 > <img src="src/assets/logo.png" align="right"/>
 
 
-[Fone](https://main.df41y9bj358vt.amplifyapp.com) is a real-time chatting application that allows users to customize every part of their conversations. 
-Choose from a selection of well-known messaging app themes to get started, and then get started by setting anything
+[Fone](https://main.dtrjhr0w2mwu1.amplifyapp.com) is a real-time chatting application that allows users to customize every part of their conversations. 
+Choose from a selection of well-known messaging app themes to get started, then customize anything
 from the receiver's contact details, to message timestamps, to even the messages you receive. 
 
 For the best experience, it is recommended that one user downloads the [Progressive Web App (PWA)](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) version of **Fone!** onto a mobile device, and that another user should use a desktop version of the website to manipulate the chatroom. When visiting this website on a mobile device, you will immediately be prompted to install the PWA.
